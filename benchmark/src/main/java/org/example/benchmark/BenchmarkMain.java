@@ -16,6 +16,7 @@ public class BenchmarkMain {
     private static final int CHUNK_GAMES = 50;
     private static final int VS_RANDOM_GAMES = 200;
     private static final int DUEL_GAMES = 500;
+    private static final int D3_GAMES = 100;
     private static final int THREADS = Runtime.getRuntime().availableProcessors();
     private static final Path OUTPUT = Path.of("results", "benchmark-results.csv");
 
@@ -44,7 +45,8 @@ public class BenchmarkMain {
         for (int depth = 0; depth <= 3; depth++) {
             Contestant em = expectiminimax(depth);
             for (Contestant mc : monteCarlos) {
-                runMatchup(runner, em, mc, DUEL_GAMES);
+                int games = depth == 3 ? D3_GAMES : DUEL_GAMES;
+                runMatchup(runner, em, mc, games);
             }
         }
 
