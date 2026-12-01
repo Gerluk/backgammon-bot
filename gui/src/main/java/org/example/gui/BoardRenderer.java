@@ -12,6 +12,7 @@ import org.example.model.Player;
 
 import java.util.Set;
 
+// Przy tworzeniu kodu w tym pliku korzystano z pomocy AI.
 public class BoardRenderer {
     private static final double MARGIN = 20;
     private static final double BAR_WIDTH = 40;

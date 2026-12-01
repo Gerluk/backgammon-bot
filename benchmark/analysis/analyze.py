@@ -8,6 +8,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+# Przy tworzeniu kodu w tym pliku korzystano z pomocy AI.
+
 DPI = 200
 
 def build_summary(df):

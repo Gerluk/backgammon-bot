@@ -23,6 +23,7 @@ import org.example.model.*;
 import java.util.Random;
 import java.util.Set;
 
+// Przy tworzeniu kodu w tym pliku korzystano z pomocy AI.
 public class MainApp extends Application {
     private static final double CANVAS_WIDTH = 900;
     private static final double CANVAS_HEIGHT = 600;
